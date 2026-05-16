@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 142 40% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 142 40% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 142 40% 10%;
+
+    --primary: 152 76% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 152 40% 95%;
+    --secondary-foreground: 152 76% 20%;
+
+    --muted: 150 20% 96%;
+    --muted-foreground: 150 10% 45%;
+
+    --accent: 152 40% 94%;
+    --accent-foreground: 152 76% 20%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 20% 90%;
+    --input: 150 20% 90%;
+    --ring: 152 76% 36%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 152 76% 36%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 150 30% 95%;
+    --sidebar-accent-foreground: 152 40% 15%;
+    --sidebar-border: 150 20% 91%;
+    --sidebar-ring: 152 76% 36%;
+
+    /* Climate Edu custom tokens */
+    --climate-green: 152 76% 36%;
+    --climate-emerald: 160 84% 39%;
+    --climate-teal: 173 80% 40%;
+    --climate-blue: 213 94% 68%;
+    --climate-purple: 271 81% 56%;
+    --climate-pink: 330 81% 60%;
+    --climate-yellow: 45 93% 47%;
+    --climate-gradient-green: linear-gradient(135deg, hsl(152, 76%, 36%), hsl(160, 84%, 39%));
+    --climate-gradient-purple: linear-gradient(135deg, hsl(271, 81%, 56%), hsl(330, 81%, 60%));
+    --climate-gradient-blue: linear-gradient(135deg, hsl(213, 94%, 68%), hsl(190, 90%, 50%));
+  }
+
+  .dark {
+    --background: 142 30% 6%;
+    --foreground: 150 20% 96%;
+
+    --card: 142 30% 6%;
+    --card-foreground: 150 20% 96%;
+
+    --popover: 142 30% 6%;
+    --popover-foreground: 150 20% 96%;
+
+    --primary: 152 76% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 150 20% 15%;
+    --secondary-foreground: 150 20% 96%;
+
+    --muted: 150 20% 15%;
+    --muted-foreground: 150 15% 60%;
+
+    --accent: 150 20% 15%;
+    --accent-foreground: 150 20% 96%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 150 20% 15%;
+    --input: 150 20% 15%;
+    --ring: 152 76% 45%;
+
+    --sidebar-background: 142 30% 8%;
+    --sidebar-foreground: 150 20% 96%;
+    --sidebar-primary: 152 76% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 15% 14%;
+    --sidebar-accent-foreground: 150 20% 96%;
+    --sidebar-border: 150 15% 14%;
+    --sidebar-ring: 152 76% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Font size accessibility */
+  html[data-font-size="small"] { font-size: 14px; }
+  html[data-font-size="medium"] { font-size: 16px; }
+  html[data-font-size="large"] { font-size: 19px; }
+
+  /* High contrast mode */
+  html.high-contrast {
+    --background: 0 0% 0%;
+    --foreground: 60 100% 50%;
+    --card: 0 0% 0%;
+    --card-foreground: 60 100% 50%;
+    --primary: 60 100% 50%;
+    --primary-foreground: 0 0% 0%;
+    --border: 60 100% 50%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 60 100% 80%;
+  }
+  html.high-contrast body { background: #000 !important; color: #ff0 !important; }
+  html.high-contrast a, html.high-contrast button { color: #ff0 !important; }
+}
